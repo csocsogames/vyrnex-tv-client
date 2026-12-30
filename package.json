@@ -1,0 +1,23 @@
+{
+  "name": "vyrnex-tv-client",
+  "version": "0.1.0",
+  "description": "Polling client for hotel TVs and signage screens: verified content, offline cache, delivery receipts.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "docs", "README.md", "LICENSE"],
+  "repository": { "type": "git", "url": "git+https://github.com/csocsogames/vyrnex-tv-client.git" },
+  "keywords": ["hotel-tv", "digital-signage", "offline-first", "device-client", "typescript"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "npm run build && node examples/demo.mjs",
+    "prepare": "npm run build"
+  },
+  "dependencies": { "zod": "^4.0.0" },
+  "devDependencies": { "@types/node": "^24.10.0", "typescript": "^5.9.3", "vitest": "^4.0.18" }
+}
